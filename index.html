@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Yahor Zhylinski</title>
-<meta name="claude:search" content="Personal website and CV of Yahor Zhylinski, a full stack developer in Warsaw. An illustrated railway poster: a ruby red train runs past the Warsaw skyline, the career is a line with stations, the tech stack rides in carriages and the contacts are printed on a train ticket. Also a portfolio or resume page.">
-<meta name="description" content="Yahor Zhylinski, full stack developer in Warsaw. Ruby on Rails, Go, Vue.js, Python and AI voice agents.">
+<meta name="claude:search" content="Personal website and CV of Yahor Zhylinski, an AI and full stack developer in Warsaw who builds AI phone calls, an AI OS and AI automation. An illustrated railway poster: a ruby red train runs past the Warsaw skyline, the career is a line with stations, the tech stack rides in carriages and the contacts are printed on a train ticket. Also a portfolio or resume page.">
+<meta name="description" content="Yahor Zhylinski, AI and full stack developer in Warsaw. AI calls, AI OS, AI company search and AI automation.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,8 +90,7 @@ figcaption{margin-top:28px;font-size:18px;font-weight:550}
 .tix>div{padding:clamp(22px,3.4vw,44px)}
 .trip{font-size:clamp(28px,5vw,62px);line-height:1;font-weight:850;font-stretch:76%;letter-spacing:-.02em;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
 .trip svg{width:1.3em;height:.6em}
-dl{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:18px 28px;margin:30px 0}
-dt{font-size:14px;color:#7a3a56}dd{font-weight:700}
+.note{margin:22px 0 30px;font-size:19px}
 .act{display:flex;flex-wrap:wrap;gap:10px}.act .alt{background:#ffe0e4;color:#330820}.act .alt:hover{background:#ffc9d1}
 .stub{border-left:3px dashed #e9a9b6;display:grid;gap:18px;align-content:space-between}
 .bar{height:92px;background:repeating-linear-gradient(90deg,#330820 0 3px,transparent 3px 5px,#330820 5px 6px,transparent 6px 10px,#330820 10px 15px,transparent 15px 17px)}
@@ -102,7 +101,7 @@ footer{margin-top:44px;color:#d3a3b8;font-size:15px}
 #route::before{left:0}#cart{left:3px}
 #route>li{grid-template-columns:minmax(0,1fr);padding-left:66px;gap:14px}
 .tix{grid-template-columns:minmax(0,1fr);-webkit-mask:none;mask:none}.stub{border-left:0;border-top:3px dashed #e9a9b6}}
-@media(max-width:600px){h1{font-size:21vw}h1 span{display:block}nav{justify-content:flex-start;column-gap:20px}dl{grid-template-columns:1fr 1fr}.sun{bottom:260px}}
+@media(max-width:600px){h1{font-size:21vw}h1 span{display:block}nav{justify-content:flex-start;column-gap:20px}.sun{bottom:260px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lay,.rail,.w{animation:none}.cab{display:none}}
 </style>
 </head>
@@ -111,7 +110,7 @@ footer{margin-top:44px;color:#d3a3b8;font-size:15px}
   <nav aria-label="Main"><a href="#work">Work</a><a href="#stack">Stack</a><a href="#contact">Contact</a></nav>
   <div class="name">
     <h1><span>Yahor</span> <span>Zhylinski</span></h1>
-    <p>Full stack developer in Warsaw, building since 2013. Mostly Ruby on Rails, with Go, Vue.js and Python alongside, and lately AI voice agents.</p>
+    <p>I build AI that does the work: phone calls, an AI OS, company search, support automation. Full stack developer in Warsaw, shipping since 2013.</p>
   </div>
   <div class="sun"></div>
   <svg id="city" class="lay" width="4800" height="360" aria-hidden="true"><defs>
@@ -132,7 +131,7 @@ footer{margin-top:44px;color:#d3a3b8;font-size:15px}
 
 <main>
 <section class="band" id="work"><div class="in">
-  <div class="lead"><h2>The line so far, Warsaw back to Minsk</h2><p>From Bitcoin Core forks and Arduino boards to live TV audiences, education and voice agents.</p></div>
+  <div class="lead"><h2>The line so far, Warsaw back to Minsk</h2><p>AI calls and AI OS today. Before that: AI company search, AI automation in education, live TV audiences and Bitcoin Core forks.</p></div>
   <ol id="route"></ol>
 </div></section>
 
@@ -144,10 +143,10 @@ footer{margin-top:44px;color:#d3a3b8;font-size:15px}
 </figure></section>
 
 <section class="band end" id="contact"><div class="in">
-  <h2>Get on board</h2>
+  <h2>Say hello</h2>
   <div class="tix"><div>
-    <p class="trip">Warsaw <svg viewBox="0 0 52 24" aria-label="to"><path d="M0 12h46M36 2l11 10-11 10" fill="none" stroke="#d6002f" stroke-width="5"/></svg> Your project</p>
-    <dl><div><dt>Driver</dt><dd>Yahor Zhylinski</dd></div><div><dt>Class</dt><dd>Full stack and AI</dd></div><div><dt>English</dt><dd>B2</dd></div></dl>
+    <p class="trip">Minsk <svg viewBox="0 0 52 24" aria-label="to"><path d="M0 12h46M36 2l11 10-11 10" fill="none" stroke="#d6002f" stroke-width="5"/></svg> Warsaw</p>
+    <p class="note">Write to me about AI agents, Rails or trains.</p>
     <div class="act"><a class="btn" href="mailto:yahor@zhylinski.pl">yahor@zhylinski.pl</a><button class="alt" id="copy">Copy email</button></div>
   </div><div class="stub"><div><a href="https://www.linkedin.com/in/zhilinskyegor/">LinkedIn</a><a href="https://github.com/yahorgur">GitHub</a></div><div class="bar" aria-hidden="true"></div></div></div>
   <footer>Yahor Zhylinski, Warsaw, Poland</footer>
@@ -170,7 +169,7 @@ const rider=(x,k)=>`<path fill="var(--head)" d="M${x} 134v-12q2-13 14-15a12 ${12
 const car=(x,name,n)=>{let s=`<path d="M${x-16} 176h30v14h-30z" fill="var(--ground)"/><rect x="${x+10}" y="38" width="560" height="166" rx="20" fill="var(--ruby)"/><path d="M${x+30} 38h520q14 0 18 11H${x+12}q4-11 18-11z" fill="var(--shine)"/><path d="M${x+10} 182h560v4q0 18-18 18H${x+28}q-18 0-18-18z" fill="var(--ruby2)"/><path d="M${x+10} 142h560v5H${x+10}z" fill="#fff"/>`;
  for(let i=0;i<6;i++){const wx=x+34+i*88;s+=`<rect x="${wx}" y="68" width="72" height="66" rx="10" fill="var(--glass)"/>`;if((i*3+n)%4<2)s+=rider(wx+12+(i*n%3)*4,i%3)}
  return s+`<text x="${x+34}" y="173">${name}</text>`+wheels(x+80,x+144,x+436,x+500)};
-$('train').innerHTML=['PostgreSQL','Python','Vue.js','Go'].map((n,i)=>car(i*584,n,i+1)).join('')+
+$('train').innerHTML=['Go','Vue.js','Python','Ruby on Rails'].map((n,i)=>car(i*584,n,i+1)).join('')+
 `<defs><linearGradient id="bm"><stop stop-color="var(--beam)"/><stop offset="1" stop-color="#ffe45c" stop-opacity="0"/></linearGradient></defs>
 <path d="M2320 176h30v14h-30zM2450 28h100v11h-100z" fill="var(--ground)"/><path d="M2470 30L2556-8 2500-40M2458-42h84" fill="none" stroke="var(--ground)" stroke-width="6" stroke-linejoin="round"/>
 <path d="M2346 58q0-20 20-20h380c106 0 190 62 226 122 12 24 2 44-26 44h-582q-18 0-18-18z" fill="var(--ruby)"/>
@@ -180,13 +179,14 @@ $('train').innerHTML=['PostgreSQL','Python','Vue.js','Go'].map((n,i)=>car(i*584,
 <path d="M2756 64c70 4 122 30 154 66h-130q-24 0-24-24z" fill="var(--glass)"/><path d="M2836 82l34 48h-18l-36-54z" fill="#fff" opacity=".28"/>
 <rect x="2676" y="66" width="56" height="116" rx="8" fill="none" stroke="var(--ruby2)" stroke-width="4"/><rect x="2686" y="76" width="36" height="46" rx="6" fill="var(--glass)"/>
 <path d="M2380 78h250M2380 94h250M2380 110h250" stroke="var(--ruby2)" stroke-width="6"/>
-<text x="2376" y="175">Ruby on Rails</text>
+<text x="2376" y="175">AI agents</text>
 <path d="M2950 162l90-22v80l-90-40z" fill="url(#bm)"/><ellipse cx="2948" cy="166" rx="14" ry="9" fill="#ffe45c"/>`+wheels(2420,2486,2790,2856);
 
 // route
 const jobs=[
-['Now','Since Nov 2024<br>Warsaw','Freelance','AI and full stack developer',['Voice agents built on Vapi','LLM-powered workflows and automations with LangChain and Windmill','Fast prototypes that turn generative AI into working products'],'Python, TypeScript, LangChain, Supabase, Vapi, Windmill'],
-['2022','Sep 2022 to Oct 2024<br>Brooklyn, remote','Ribbon Education','Senior full stack developer',['Led full stack development of an AI platform for student support. ETS acquired the company in 2025','Real-time notifications and analytics dashboards','Faster database queries and background jobs','Scoping, estimates and sprint planning'],'Ruby on Rails, Vue.js, PostgreSQL, Redis, Sidekiq, Python, FastAPI, Docker, Heroku'],
+['Now','Since 2025<br>Warsaw','AI calls and AI OS','AI and full stack developer',['AI calls: voice agents that hold phone conversations','AI OS: agents and automations working in one system','Full stack around them, from the backend to the interface'],'TypeScript, voice agents, LLM workflows'],
+['2024','From Nov 2024<br>Warsaw','AI company search','AI and full stack developer, freelance',['Search that finds companies with AI','LLM-powered workflows and automations','Voice agent prototypes'],'Python, TypeScript, LangChain, Supabase, Vapi, Windmill'],
+['2022','Sep 2022 to Oct 2024<br>Brooklyn, remote','Ribbon Education','Senior full stack developer',['AI automation of student support: led full stack development of the platform','ETS acquired the company in 2025','Real-time notifications and analytics dashboards','Faster database queries and background jobs','Scoping, estimates and sprint planning'],'Ruby on Rails, Vue.js, PostgreSQL, Redis, Sidekiq, Python, FastAPI, Docker, Heroku'],
 ['2016','Jun 2016 to Aug 2022<br>UK, remote','Monterosa','Senior full stack developer',['Real-time audience engagement for live events and broadcasts','Designed and shipped new microservices in Go and Ruby','Moved the legacy Ember.js interface to Vue.js','End-to-end tests that automated 80% of QA regression scenarios','Better observability with Prometheus and Grafana'],'Go, Ruby on Rails, Vue.js, Ember.js, PostgreSQL, Docker, Gherkin, Watir'],
 ['2013','Sep 2013 to May 2016<br>Remote','Client projects','Full stack developer',['Crypto exchange dashboards with live data and trade execution','Forks of Bitcoin Core with custom wallet features','Embedded systems on Arduino'],'JavaScript, Node.js, C++, Bitcoin Core, Arduino'],
 ['2011','2011 to 2016<br>Minsk','Belarusian State University','BSc in Software Engineering, Faculty of Applied Mathematics',['Automated Testing Course, A1QA, 2016','Resource Management Course, Andrey Aminov, 2023'],'Where the line starts']];
@@ -200,7 +200,7 @@ const ask=()=>{if(!due)due=requestAnimationFrame(move)};
 addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);move();
 
 // carriages
-const sets=[['Backend',2,'Ruby on Rails','Go','Python','Node.js','FastAPI','Sidekiq','REST APIs','Microservices'],['Frontend',2,'Vue.js','TypeScript','JavaScript','Ember.js','HTML and CSS'],['AI and automation',2,'Voice agents','LangChain','Vapi','OpenAI APIs','Supabase','Windmill'],['Data and operations',1,'PostgreSQL','Redis','Docker','AWS','Heroku','GitLab CI','Prometheus','Grafana','RSpec']];
+const sets=[['AI',3,'Voice agents','AI automation','LLM workflows','LangChain','Vapi','OpenAI APIs','Supabase','Windmill'],['Backend',2,'Ruby on Rails','Go','Python','Node.js','FastAPI','Sidekiq','REST APIs','Microservices'],['Frontend',2,'Vue.js','TypeScript','JavaScript','Ember.js','HTML and CSS'],['Data and operations',1,'PostgreSQL','Redis','Docker','AWS','Heroku','GitLab CI','Prometheus','Grafana','RSpec']];
 $('set').innerHTML=sets.map(([n,k,...a])=>`<div class="car"><h3>${n}</h3><ul>${a.map((x,i)=>`<li${i<k?' class="top"':''}>${x}</li>`).join('')}</ul></div>`).join('');
 
 // driving: every moving layer shares one speed

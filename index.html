@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Yahor Zhylinski</title>
+<meta name="claude:search" content="Personal website and CV of Yahor Zhylinski, a full stack developer in Warsaw. An illustrated railway poster: a ruby red train runs past the Warsaw skyline, the career is a line with stations, the tech stack rides in carriages and the contacts are printed on a train ticket. Also a portfolio or resume page.">
+<meta name="description" content="Yahor Zhylinski, full stack developer in Warsaw. Ruby on Rails, Go, Vue.js, Python and AI voice agents.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#170920);--ink:light-dark(#330820,#ffe8ec);--soft:light-dark(#7a3a56,#d3a3b8);--line:light-dark(#f3cdd5,#43213f);
+--sky1:light-dark(#ff8fa9,#140a33);--sky2:light-dark(#ffe0cf,#8a2a62);--sun:light-dark(#fff6df,#ffe9f0);
+--city:light-dark(#f58ba3,#3d1a55);--city2:light-dark(#ec6d8c,#4b2062);--lit:light-dark(#ffc4c4,#ffd85c);
+--hill:light-dark(#dd4c75,#2c1040);--wood:light-dark(#a3214f,#1d0a2e);--ground:light-dark(#330820,#0e0418);
+--ruby:light-dark(#d6002f,#e4123f);--ruby2:light-dark(#a00027,#a10a34);--shine:light-dark(#ff5a74,#ff5f7d);
+--glass:light-dark(#451029,#ffdf70);--head:light-dark(#8a2c50,#6d2038);--lemon:#ffe45c;--beam:light-dark(#ffe45c00,#ffe45c99);--role:light-dark(#d6002f,#ff6b86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--lemon);outline-offset:3px}
+.in{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
+h2{font-size:clamp(34px,5.4vw,68px);line-height:1;font-weight:850;font-stretch:80%;letter-spacing:-.02em;text-wrap:balance}
+
+/* hero */
+header{position:relative;height:max(640px,min(100svh,900px));overflow:hidden;background:linear-gradient(var(--sky1),var(--sky2) 78%);isolation:isolate}
+nav{display:flex;gap:4px 26px;flex-wrap:wrap;justify-content:flex-end;padding:14px max(5vw,16px) 0;font-weight:600}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+.name{position:relative;z-index:1;padding:clamp(8px,2.4vh,28px) max(5vw,16px) 0}
+h1{font-size:clamp(64px,12.4vw,186px);line-height:.84;font-weight:900;font-stretch:72%;letter-spacing:-.02em;word-spacing:.07em}
+.name p{max-width:34em;margin-top:clamp(16px,2.4vw,30px);font-size:clamp(17px,1.7vw,22px);line-height:1.4;font-weight:550}
+.sun{position:absolute;z-index:-1;border-radius:50%;background:var(--sun);width:clamp(150px,21vw,290px);aspect-ratio:1;right:11vw;bottom:clamp(230px,34%,320px)}
+.lay{position:absolute;left:0;display:block;animation:go linear infinite}
+@keyframes go{to{transform:translateX(-1600px)}}
+#city{bottom:150px;animation-duration:150s}#hill{bottom:84px;animation-duration:64s}#wood{bottom:84px;animation-duration:20s}#pole{bottom:calc(clamp(150px,19vw,224px) - 158px);animation-duration:6s}
+.soil{position:absolute;inset:auto 0 0;height:86px;background:var(--ground)}
+.rail{position:absolute;left:0;bottom:62px;width:4800px;height:18px;border-top:4px solid var(--shine);background:repeating-linear-gradient(90deg,var(--wood) 0 22px,transparent 22px 50px) 0 4px/100% 9px no-repeat;animation:go 5s linear infinite}
+#train{position:absolute;right:max(-1vw,-20px);bottom:78px;height:clamp(150px,19vw,224px);width:auto;max-width:none;overflow:visible}
+#train text{font:800 27px Archivo,Arial,sans-serif;fill:#fff}
+.w{transform-box:fill-box;transform-origin:center;animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cab{position:absolute;left:max(5vw,16px);bottom:10px;display:flex;gap:10px}
+button,.btn{font:650 16px/1 Archivo,Arial,sans-serif;min-height:44px;padding:0 18px;border-radius:22px;border:0;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none;background:var(--ruby);color:#fff}
+button:hover,.btn:hover{background:var(--ruby2)}
+.cab button+button{background:transparent;box-shadow:inset 0 0 0 2px #ffffff80}
+
+/* route */
+.lead{display:grid;grid-template-columns:1.7fr 1fr;gap:24px 60px;align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+.lead p{font-size:19px;color:var(--soft);max-width:36em}
+#route{position:relative;list-style:none}
+#route::before{content:"";position:absolute;top:0;bottom:0;left:calc(25% + 8px);width:44px;background:linear-gradient(90deg,transparent 9px,var(--ruby) 9px 14px,transparent 14px 30px,var(--ruby) 30px 35px,transparent 35px),repeating-linear-gradient(var(--line) 0 9px,transparent 9px 26px)}
+#cart{position:absolute;top:0;left:calc(25% + 11px);width:38px;height:104px;z-index:1;will-change:transform}
+#route>li{display:grid;grid-template-columns:25% 1fr;column-gap:88px;padding-bottom:clamp(52px,7vw,96px)}
+#route>li:last-child{padding-bottom:16px}
+.yr{font-size:clamp(30px,4.5vw,60px);font-weight:850;font-stretch:76%;line-height:.95;letter-spacing:-.02em}
+.yr small{display:block;margin-top:10px;font-size:16px;font-weight:500;font-stretch:100%;letter-spacing:0;line-height:1.35;color:var(--soft)}
+h3{font-size:clamp(24px,2.7vw,36px);line-height:1.08;font-weight:800;font-stretch:88%}
+.role{font-weight:600;color:var(--role);margin:6px 0 16px}
+.two{display:grid;grid-template-columns:1.7fr 1fr;gap:20px 48px}
+.two ul{list-style:none;display:grid;gap:8px}.two li{padding-left:22px;position:relative}
+.two li::before{content:"";position:absolute;left:0;top:.68em;width:12px;height:3px;background:var(--ruby)}
+.kit{color:var(--soft);font-size:16px}
+
+/* carriages */
+.cars{background:var(--ruby);color:#fff;overflow:hidden}
+.set{display:grid;grid-template-columns:repeat(2,1fr);gap:46px 26px;margin-top:clamp(32px,5vw,60px)}
+.car{position:relative;background:#fff;color:#330820;border-radius:26px 26px 10px 10px;padding:20px 24px 30px;box-shadow:inset 0 -14px #330820}
+.car::before,.car::after{content:"";position:absolute;bottom:-20px;width:74px;height:20px;background:radial-gradient(circle at 18px 4px,#330820 15px,transparent 16px),radial-gradient(circle at 56px 4px,#330820 15px,transparent 16px)}
+.car::before{left:34px}.car::after{right:34px}
+.car h3{font-size:24px;margin-bottom:14px}
+.car ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.car li{background:#ffe0e4;border-radius:9px;padding:9px 13px;font-weight:600;line-height:1.2}
+.car li.top{background:#330820;color:var(--lemon)}
+
+/* quote */
+.say{background:linear-gradient(var(--sky2),var(--sky1))}
+blockquote{font-size:clamp(25px,3.9vw,50px);line-height:1.13;font-weight:750;font-stretch:84%;letter-spacing:-.012em;text-wrap:pretty}
+figcaption{margin-top:28px;font-size:18px;font-weight:550}
+
+/* ticket */
+.end{background:var(--ground);color:#ffe8ec}
+.tix{margin-top:clamp(28px,5vw,56px);display:grid;grid-template-columns:1fr 300px;background:#fff;color:#330820;border-radius:18px;
+-webkit-mask:radial-gradient(circle 15px at calc(100% - 300px) 0,transparent 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 15px at calc(100% - 300px) 100%,transparent 98%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 15px at calc(100% - 300px) 0,transparent 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 15px at calc(100% - 300px) 100%,transparent 98%,#000) bottom/100% 51% no-repeat}
+.tix>div{padding:clamp(22px,3.4vw,44px)}
+.trip{font-size:clamp(28px,5vw,62px);line-height:1;font-weight:850;font-stretch:76%;letter-spacing:-.02em;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.trip svg{width:1.3em;height:.6em}
+dl{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:18px 28px;margin:30px 0}
+dt{font-size:14px;color:#7a3a56}dd{font-weight:700}
+.act{display:flex;flex-wrap:wrap;gap:10px}.act .alt{background:#ffe0e4;color:#330820}.act .alt:hover{background:#ffc9d1}
+.stub{border-left:3px dashed #e9a9b6;display:grid;gap:18px;align-content:space-between}
+.bar{height:92px;background:repeating-linear-gradient(90deg,#330820 0 3px,transparent 3px 5px,#330820 5px 6px,transparent 6px 10px,#330820 10px 15px,transparent 15px 17px)}
+.stub a{display:flex;align-items:center;min-height:44px;font-weight:700}
+footer{margin-top:44px;color:#d3a3b8;font-size:15px}
+
+@media(max-width:860px){.lead,.two,.set{grid-template-columns:minmax(0,1fr)}
+#route::before{left:0}#cart{left:3px}
+#route>li{grid-template-columns:minmax(0,1fr);padding-left:66px;gap:14px}
+.tix{grid-template-columns:minmax(0,1fr);-webkit-mask:none;mask:none}.stub{border-left:0;border-top:3px dashed #e9a9b6}}
+@media(max-width:600px){h1{font-size:21vw}h1 span{display:block}nav{justify-content:flex-start;column-gap:20px}dl{grid-template-columns:1fr 1fr}.sun{bottom:260px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lay,.rail,.w{animation:none}.cab{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#stack">Stack</a><a href="#contact">Contact</a></nav>
+  <div class="name">
+    <h1><span>Yahor</span> <span>Zhylinski</span></h1>
+    <p>Full stack developer in Warsaw, building since 2013. Mostly Ruby on Rails, with Go, Vue.js and Python alongside, and lately AI voice agents.</p>
+  </div>
+  <div class="sun"></div>
+  <svg id="city" class="lay" width="4800" height="360" aria-hidden="true"><defs>
+    <pattern id="win" width="14" height="18" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="4" height="6" fill="var(--lit)"/></pattern>
+    <g id="c1">
+      <g fill="var(--city)"><path d="M0 360V290l22-24 22 24v-14l20-22 20 22v20l24-26 24 26v64zM170 360V210h62v150zM246 360V170l54 16v174zM545 360V200h66v160zM880 360V190h58v170zM950 360V240h80v120zM1460 360v-74l24-26 24 26v-10l22-24 22 24v14l24-24 24 24v70z"/>
+      <path d="M1040 318h420v9h-420zM1240 112l-38 248h15l23-160 23 160h15z"/><path d="M1240 130 1070 318M1240 140 1112 318M1240 150 1155 318M1240 130l170 188M1240 140l128 178M1240 150l85 168" stroke="var(--city)" stroke-width="2.5" fill="none"/></g>
+      <g fill="var(--city2)"><path d="M322 360V226l8-14 8-12 8 12 8 14v24h16v-76l10-8v-34h16v-22h12L420 14l12 96h12v22h16v34l10 8v76h16v-24l8-14 8-12 8 12 8 14v134z"/><path d="M636 360V104l62-34V8h5v352z"/><path d="M756 360V164c4-44 44-72 82-60 22 70 18 170 20 256z"/></g>
+      <path fill="url(#win)" d="M176 220h50v130h-50zM252 196h42v154h-42zM332 262h178v88H332zM382 178h76v70h-76zM644 122h50v228h-50zM768 172h74v178h-74zM550 210h56v140h-56zM886 200h46v150h-46zM956 250h68v60h-68z"/>
+    </g></defs><use href="#c1"/><use href="#c1" x="1600"/><use href="#c1" x="3200"/></svg>
+  <svg id="hill" class="lay" width="4800" height="164" aria-hidden="true"><defs><path id="h1" fill="var(--hill)" d="M0 164V70c140-60 260-50 400-10s230 40 380-10 250-40 390 0 260 40 430 20v94z"/></defs><use href="#h1"/><use href="#h1" x="1600"/><use href="#h1" x="3200"/></svg>
+  <svg id="wood" class="lay" width="4800" height="120" aria-hidden="true"><defs><g id="w1"></g></defs><use href="#w1"/><use href="#w1" x="1600"/><use href="#w1" x="3200"/></svg>
+  <div class="soil"></div><div class="rail"></div>
+  <svg id="train" viewBox="0 0 3040 250" role="img" aria-label="A ruby red train running past the Warsaw skyline"></svg>
+  <svg id="pole" class="lay" width="4800" height="330" aria-hidden="true"><defs><g id="p1"><path fill="var(--ground)" d="M300 330V24h9v306zM1100 330V24h9v306zM300 34h70v5h-70zM1100 34h70v5h-70z"/><path d="M0 52Q170 74 366 38 760 82 1166 38 1400 64 1600 52" stroke="var(--ground)" stroke-width="2.5" fill="none"/></g></defs><use href="#p1"/><use href="#p1" x="1600"/><use href="#p1" x="3200"/></svg>
+  <div class="cab"><button id="horn">Sound the horn</button><button id="stop">Stop the train</button></div>
+</header>
+
+<main>
+<section class="band" id="work"><div class="in">
+  <div class="lead"><h2>The line so far, Warsaw back to Minsk</h2><p>From Bitcoin Core forks and Arduino boards to live TV audiences, education and voice agents.</p></div>
+  <ol id="route"></ol>
+</div></section>
+
+<section class="band cars" id="stack"><div class="in"><h2>What I travel with</h2><div class="set" id="set"></div></div></section>
+
+<section class="band say"><figure class="in">
+  <blockquote>“Yahor is one of the best developers I've ever worked with. He is unafraid of complex features and is incredibly efficient with his time. He always completed the most story points per sprint of our engineering team.”</blockquote>
+  <figcaption><a href="https://www.linkedin.com/in/jmburges/">Joe Burgess</a>, CTO, Ribbon Education</figcaption>
+</figure></section>
+
+<section class="band end" id="contact"><div class="in">
+  <h2>Get on board</h2>
+  <div class="tix"><div>
+    <p class="trip">Warsaw <svg viewBox="0 0 52 24" aria-label="to"><path d="M0 12h46M36 2l11 10-11 10" fill="none" stroke="#d6002f" stroke-width="5"/></svg> Your project</p>
+    <dl><div><dt>Driver</dt><dd>Yahor Zhylinski</dd></div><div><dt>Class</dt><dd>Full stack and AI</dd></div><div><dt>English</dt><dd>B2</dd></div></dl>
+    <div class="act"><a class="btn" href="mailto:yahor@zhylinski.pl">yahor@zhylinski.pl</a><button class="alt" id="copy">Copy email</button></div>
+  </div><div class="stub"><div><a href="https://www.linkedin.com/in/zhilinskyegor/">LinkedIn</a><a href="https://github.com/yahorgur">GitHub</a></div><div class="bar" aria-hidden="true"></div></div></div>
+  <footer>Yahor Zhylinski, Warsaw, Poland</footer>
+</div></section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+// forest
+let t='<path fill="var(--wood)" d="M0 120V84q400-22 800 0t800 0v36z"/>';
+for(let i=0;i<46;i++){const x=20+i*34+(i*37%19),h=44+(i*53%46),y=100;
+ t+=i%5<2?`<path fill="var(--wood)" d="M${x-h*.34} ${y}q${-h*.1} ${-h*.7} ${h*.34} ${-h*.86}q${h*.44} ${h*.16} ${h*.34} ${h*.86}z"/>`
+ :`<path fill="var(--wood)" d="M${x} ${y-h}l${h*.2} ${h*.42}h${-h*.08}l${h*.17} ${h*.58}h${-h*.58}l${h*.17} ${-h*.58}h${-h*.08}z"/>`}
+$('w1').innerHTML=t;
+// train
+const wheel=x=>`<g class="w"><circle cx="${x}" cy="222" r="25" fill="var(--ground)"/><circle cx="${x}" cy="222" r="17" fill="none" stroke="var(--shine)" stroke-width="4"/><path d="M${x-15} 222h30M${x} 207v30" stroke="var(--shine)" stroke-width="4"/></g>`;
+const wheels=(...a)=>a.map(wheel).join('');
+const rider=(x,k)=>`<path fill="var(--head)" d="M${x} 134v-12q2-13 14-15a12 ${12+k} 0 1 1 14 0q12 2 14 15v12z"/>`;
+const car=(x,name,n)=>{let s=`<path d="M${x-16} 176h30v14h-30z" fill="var(--ground)"/><rect x="${x+10}" y="38" width="560" height="166" rx="20" fill="var(--ruby)"/><path d="M${x+30} 38h520q14 0 18 11H${x+12}q4-11 18-11z" fill="var(--shine)"/><path d="M${x+10} 182h560v4q0 18-18 18H${x+28}q-18 0-18-18z" fill="var(--ruby2)"/><path d="M${x+10} 142h560v5H${x+10}z" fill="#fff"/>`;
+ for(let i=0;i<6;i++){const wx=x+34+i*88;s+=`<rect x="${wx}" y="68" width="72" height="66" rx="10" fill="var(--glass)"/>`;if((i*3+n)%4<2)s+=rider(wx+12+(i*n%3)*4,i%3)}
+ return s+`<text x="${x+34}" y="173">${name}</text>`+wheels(x+80,x+144,x+436,x+500)};
+$('train').innerHTML=['PostgreSQL','Python','Vue.js','Go'].map((n,i)=>car(i*584,n,i+1)).join('')+
+`<defs><linearGradient id="bm"><stop stop-color="var(--beam)"/><stop offset="1" stop-color="#ffe45c" stop-opacity="0"/></linearGradient></defs>
+<path d="M2320 176h30v14h-30zM2450 28h100v11h-100z" fill="var(--ground)"/><path d="M2470 30L2556-8 2500-40M2458-42h84" fill="none" stroke="var(--ground)" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2346 58q0-20 20-20h380c106 0 190 62 226 122 12 24 2 44-26 44h-582q-18 0-18-18z" fill="var(--ruby)"/>
+<path d="M2366 38h380c42 0 80 10 112 25-34-9-70-14-112-14H2348q4-11 18-11z" fill="var(--shine)"/>
+<path d="M2346 182h633c-4 14-14 22-33 22h-582q-18 0-18-18z" fill="var(--ruby2)"/>
+<path d="M2346 142h614l5 6h-619z" fill="#fff"/>
+<path d="M2756 64c70 4 122 30 154 66h-130q-24 0-24-24z" fill="var(--glass)"/><path d="M2836 82l34 48h-18l-36-54z" fill="#fff" opacity=".28"/>
+<rect x="2676" y="66" width="56" height="116" rx="8" fill="none" stroke="var(--ruby2)" stroke-width="4"/><rect x="2686" y="76" width="36" height="46" rx="6" fill="var(--glass)"/>
+<path d="M2380 78h250M2380 94h250M2380 110h250" stroke="var(--ruby2)" stroke-width="6"/>
+<text x="2376" y="175">Ruby on Rails</text>
+<path d="M2950 162l90-22v80l-90-40z" fill="url(#bm)"/><ellipse cx="2948" cy="166" rx="14" ry="9" fill="#ffe45c"/>`+wheels(2420,2486,2790,2856);
+
+// route
+const jobs=[
+['Now','Since Nov 2024<br>Warsaw','Freelance','AI and full stack developer',['Voice agents built on Vapi','LLM-powered workflows and automations with LangChain and Windmill','Fast prototypes that turn generative AI into working products'],'Python, TypeScript, LangChain, Supabase, Vapi, Windmill'],
+['2022','Sep 2022 to Oct 2024<br>Brooklyn, remote','Ribbon Education','Senior full stack developer',['Led full stack development of an AI platform for student support. ETS acquired the company in 2025','Real-time notifications and analytics dashboards','Faster database queries and background jobs','Scoping, estimates and sprint planning'],'Ruby on Rails, Vue.js, PostgreSQL, Redis, Sidekiq, Python, FastAPI, Docker, Heroku'],
+['2016','Jun 2016 to Aug 2022<br>UK, remote','Monterosa','Senior full stack developer',['Real-time audience engagement for live events and broadcasts','Designed and shipped new microservices in Go and Ruby','Moved the legacy Ember.js interface to Vue.js','End-to-end tests that automated 80% of QA regression scenarios','Better observability with Prometheus and Grafana'],'Go, Ruby on Rails, Vue.js, Ember.js, PostgreSQL, Docker, Gherkin, Watir'],
+['2013','Sep 2013 to May 2016<br>Remote','Client projects','Full stack developer',['Crypto exchange dashboards with live data and trade execution','Forks of Bitcoin Core with custom wallet features','Embedded systems on Arduino'],'JavaScript, Node.js, C++, Bitcoin Core, Arduino'],
+['2011','2011 to 2016<br>Minsk','Belarusian State University','BSc in Software Engineering, Faculty of Applied Mathematics',['Automated Testing Course, A1QA, 2016','Resource Management Course, Andrey Aminov, 2023'],'Where the line starts']];
+$('route').innerHTML=jobs.map(([y,w,c,r,l,k])=>`<li><div class="yr">${y}<small>${w}</small></div><div><h3>${c}</h3><p class="role">${r}</p><div class="two"><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><p class="kit">${k}</p></div></div></li>`).join('')+
+`<li id="cart" aria-hidden="true" style="display:block;padding:0"><svg viewBox="0 0 38 104" width="38" height="104"><path d="M3 10q0-10 10-10h12q10 0 10 10v62q0 24-16 32Q3 96 3 72z" fill="var(--ruby)"/><path d="M3 10q0-10 10-10h4v103Q3 94 3 72z" fill="var(--shine)" opacity=".55"/><path d="M8 72h22q-1 12-11 18Q9 84 8 72z" fill="var(--glass)"/><path d="M11 12h16M11 22h16M11 32h16" stroke="var(--ruby2)" stroke-width="4"/></svg></li>`;
+// The marker is the last list item, so the real last station loses its padding here.
+$('route').children[jobs.length-1].style.paddingBottom='16px';
+const cart=$('cart'),route=$('route');let due=0;
+const move=()=>{due=0;const b=route.getBoundingClientRect(),y=Math.max(0,Math.min(b.height-104,innerHeight*.42-b.top));cart.style.transform=`translateY(${y}px)`};
+const ask=()=>{if(!due)due=requestAnimationFrame(move)};
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);move();
+
+// carriages
+const sets=[['Backend',2,'Ruby on Rails','Go','Python','Node.js','FastAPI','Sidekiq','REST APIs','Microservices'],['Frontend',2,'Vue.js','TypeScript','JavaScript','Ember.js','HTML and CSS'],['AI and automation',2,'Voice agents','LangChain','Vapi','OpenAI APIs','Supabase','Windmill'],['Data and operations',1,'PostgreSQL','Redis','Docker','AWS','Heroku','GitLab CI','Prometheus','Grafana','RSpec']];
+$('set').innerHTML=sets.map(([n,k,...a])=>`<div class="car"><h3>${n}</h3><ul>${a.map((x,i)=>`<li${i<k?' class="top"':''}>${x}</li>`).join('')}</ul></div>`).join('');
+
+// driving: every moving layer shares one speed
+let speed=1,goal=1,on=true,tick=0,back;
+const drive=()=>{speed+=(goal-speed)*.045;if(Math.abs(goal-speed)<.01)speed=goal;
+ document.querySelectorAll('.lay,.rail,.w').forEach(e=>e.getAnimations().forEach(a=>a.playbackRate=speed));
+ tick=speed===goal?0:requestAnimationFrame(drive)};
+const to=v=>{goal=v;if(!tick)tick=requestAnimationFrame(drive)};
+$('stop').onclick=e=>{clearTimeout(back);on=!on;to(on?1:0);e.target.textContent=on?'Stop the train':'Depart'};
+let ac;
+$('horn').onclick=()=>{
+ if(on){clearTimeout(back);to(3);back=setTimeout(()=>to(1),1800)}
+ try{ac??=new AudioContext();ac.resume();const n=ac.currentTime;
+  [[311,0,.45],[370,0,.45],[247,.5,1.1],[311,.5,1.1]].forEach(([f,s,d])=>{const o=ac.createOscillator(),g=ac.createGain(),q=ac.createBiquadFilter();
+   o.type='sawtooth';o.frequency.value=f;q.type='lowpass';q.frequency.value=1300;
+   g.gain.setValueAtTime(0,n+s);g.gain.linearRampToValueAtTime(.07,n+s+.05);g.gain.setValueAtTime(.07,n+s+d-.15);g.gain.linearRampToValueAtTime(0,n+s+d);
+   o.connect(q).connect(g).connect(ac.destination);o.start(n+s);o.stop(n+s+d)})}catch{}
+};
+$('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('yahor@zhylinski.pl');b.textContent='Copied'}catch{b.textContent='Could not copy'}setTimeout(()=>b.textContent='Copy email',1800)};
+}
+</script>
+</body>
+</html>
